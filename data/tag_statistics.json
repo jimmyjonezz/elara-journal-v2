@@ -1,8 +1,8 @@
 {
   "память": {
-    "count": 103,
+    "count": 104,
     "firstSeen": "2026-03-04",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "types": [
       "static",
       "critic"
@@ -68,9 +68,9 @@
     ]
   },
   "время": {
-    "count": 243,
+    "count": 244,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-11-26",
+    "lastSeen": "2026-11-29",
     "types": [
       "static",
       "critic"
@@ -178,9 +178,9 @@
     ]
   },
   "мысль": {
-    "count": 14,
+    "count": 15,
     "firstSeen": "2026-03-09",
-    "lastSeen": "2026-07-30",
+    "lastSeen": "2026-11-29",
     "types": [
       "static",
       "critic"
@@ -1010,6 +1010,22 @@
     "count": 1,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-28",
+    "types": [
+      "critic"
+    ]
+  },
+  "диалог_с_тишиной": {
+    "count": 1,
+    "firstSeen": "2026-11-29",
+    "lastSeen": "2026-11-29",
+    "types": [
+      "critic"
+    ]
+  },
+  "материализация_внутреннего": {
+    "count": 1,
+    "firstSeen": "2026-11-29",
+    "lastSeen": "2026-11-29",
     "types": [
       "critic"
     ]
