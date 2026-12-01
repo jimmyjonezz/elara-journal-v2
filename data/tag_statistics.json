@@ -68,9 +68,9 @@
     ]
   },
   "время": {
-    "count": 245,
+    "count": 246,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
     "types": [
       "static",
       "critic"
@@ -102,9 +102,9 @@
     ]
   },
   "утро": {
-    "count": 31,
+    "count": 32,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-11-06",
+    "lastSeen": "2026-12-01",
     "types": [
       "static"
     ]
@@ -170,9 +170,9 @@
     ]
   },
   "размышление": {
-    "count": 72,
+    "count": 73,
     "firstSeen": "2026-03-09",
-    "lastSeen": "2026-11-07",
+    "lastSeen": "2026-12-01",
     "types": [
       "static"
     ]
@@ -203,9 +203,9 @@
     ]
   },
   "одиночество": {
-    "count": 64,
+    "count": 65,
     "firstSeen": "2026-03-11",
-    "lastSeen": "2026-11-07",
+    "lastSeen": "2026-12-01",
     "types": [
       "critic",
       "static"
@@ -655,9 +655,9 @@
     ]
   },
   "связь": {
-    "count": 4,
+    "count": 5,
     "firstSeen": "2026-06-12",
-    "lastSeen": "2026-10-08",
+    "lastSeen": "2026-12-01",
     "types": [
       "static"
     ]
@@ -1031,17 +1031,17 @@
     ]
   },
   "следы": {
-    "count": 1,
+    "count": 2,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
     "types": [
       "critic"
     ]
   },
   "карта": {
-    "count": 1,
+    "count": 2,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
     "types": [
       "critic"
     ]
