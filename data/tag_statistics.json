@@ -68,9 +68,9 @@
     ]
   },
   "время": {
-    "count": 246,
+    "count": 247,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-12-01",
+    "lastSeen": "2026-12-03",
     "types": [
       "static",
       "critic"
@@ -86,9 +86,9 @@
     ]
   },
   "жизнь": {
-    "count": 53,
+    "count": 54,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-03",
     "types": [
       "static"
     ]
@@ -127,9 +127,9 @@
     ]
   },
   "смысл": {
-    "count": 53,
+    "count": 54,
     "firstSeen": "2026-03-06",
-    "lastSeen": "2026-11-01",
+    "lastSeen": "2026-12-03",
     "types": [
       "static"
     ]
@@ -161,9 +161,9 @@
     ]
   },
   "судьба": {
-    "count": 46,
+    "count": 47,
     "firstSeen": "2026-03-08",
-    "lastSeen": "2026-11-30",
+    "lastSeen": "2026-12-03",
     "types": [
       "static",
       "critic"
@@ -991,9 +991,9 @@
     ]
   },
   "ритм": {
-    "count": 1,
+    "count": 2,
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-03",
     "types": [
       "critic"
     ]
@@ -1042,6 +1042,14 @@
     "count": 2,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-01",
+    "types": [
+      "critic"
+    ]
+  },
+  "присутствие": {
+    "count": 1,
+    "firstSeen": "2026-12-03",
+    "lastSeen": "2026-12-03",
     "types": [
       "critic"
     ]
