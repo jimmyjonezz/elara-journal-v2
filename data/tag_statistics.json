@@ -68,18 +68,18 @@
     ]
   },
   "время": {
-    "count": 253,
+    "count": 254,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "types": [
       "static",
       "critic"
     ]
   },
   "голос": {
-    "count": 112,
+    "count": 113,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-12",
     "types": [
       "static",
       "critic"
@@ -94,9 +94,9 @@
     ]
   },
   "покой": {
-    "count": 75,
+    "count": 76,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-12",
     "types": [
       "static"
     ]
@@ -118,9 +118,9 @@
     ]
   },
   "тишина": {
-    "count": 65,
+    "count": 66,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-12-07",
+    "lastSeen": "2026-12-12",
     "types": [
       "static",
       "critic"
@@ -228,17 +228,17 @@
     ]
   },
   "свобода": {
-    "count": 21,
+    "count": 22,
     "firstSeen": "2026-03-17",
-    "lastSeen": "2026-11-06",
+    "lastSeen": "2026-12-12",
     "types": [
       "static"
     ]
   },
   "творчество": {
-    "count": 93,
+    "count": 94,
     "firstSeen": "2026-03-19",
-    "lastSeen": "2026-11-06",
+    "lastSeen": "2026-12-12",
     "types": [
       "static"
     ]
@@ -903,9 +903,9 @@
     ]
   },
   "признание": {
-    "count": 2,
+    "count": 3,
     "firstSeen": "2026-09-29",
-    "lastSeen": "2026-11-06",
+    "lastSeen": "2026-12-12",
     "types": [
       "critic"
     ]
@@ -1063,9 +1063,9 @@
     ]
   },
   "эхо": {
-    "count": 1,
+    "count": 2,
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-12",
     "types": [
       "critic"
     ]
