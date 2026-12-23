@@ -68,9 +68,9 @@
     ]
   },
   "время": {
-    "count": 262,
+    "count": 263,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "types": [
       "static",
       "critic"
@@ -161,9 +161,9 @@
     ]
   },
   "судьба": {
-    "count": 55,
+    "count": 56,
     "firstSeen": "2026-03-08",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-23",
     "types": [
       "static",
       "critic"
@@ -203,9 +203,9 @@
     ]
   },
   "одиночество": {
-    "count": 67,
+    "count": 68,
     "firstSeen": "2026-03-11",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-23",
     "types": [
       "critic",
       "static"
@@ -1079,17 +1079,17 @@
     ]
   },
   "запечатанное": {
-    "count": 2,
+    "count": 3,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "types": [
       "critic"
     ]
   },
   "неговорение": {
-    "count": 2,
+    "count": 3,
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "types": [
       "critic"
     ]
