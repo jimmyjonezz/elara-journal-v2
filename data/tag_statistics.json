@@ -68,9 +68,9 @@
     ]
   },
   "время": {
-    "count": 263,
+    "count": 264,
     "firstSeen": "2026-03-05",
-    "lastSeen": "2026-12-23",
+    "lastSeen": "2026-12-29",
     "types": [
       "static",
       "critic"
@@ -127,9 +127,9 @@
     ]
   },
   "смысл": {
-    "count": 58,
+    "count": 59,
     "firstSeen": "2026-03-06",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-29",
     "types": [
       "static"
     ]
@@ -228,17 +228,17 @@
     ]
   },
   "свобода": {
-    "count": 23,
+    "count": 24,
     "firstSeen": "2026-03-17",
-    "lastSeen": "2026-12-16",
+    "lastSeen": "2026-12-29",
     "types": [
       "static"
     ]
   },
   "творчество": {
-    "count": 96,
+    "count": 97,
     "firstSeen": "2026-03-19",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-29",
     "types": [
       "static"
     ]
@@ -1090,6 +1090,22 @@
     "count": 4,
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-28",
+    "types": [
+      "critic"
+    ]
+  },
+  "невидимость": {
+    "count": 1,
+    "firstSeen": "2026-12-29",
+    "lastSeen": "2026-12-29",
+    "types": [
+      "critic"
+    ]
+  },
+  "след": {
+    "count": 1,
+    "firstSeen": "2026-12-29",
+    "lastSeen": "2026-12-29",
     "types": [
       "critic"
     ]
